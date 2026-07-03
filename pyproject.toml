@@ -2,7 +2,18 @@
 name = "rag-dg"
 version = "0.1.0"
 description = "Bilingual Data Governance RAG agent with always-on citations"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Guido Tomasella", email = "guido.thelion@gmail.com" }]
 requires-python = ">=3.10"
+keywords = ["rag", "data-governance", "llm", "citations", "bilingual", "gdpr", "compliance"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
 dependencies = [
     "anthropic==0.109.0",
     "pydantic>=2.0.0",
@@ -24,6 +35,10 @@ rag = [
 api = ["fastapi>=0.115.0", "uvicorn>=0.30.0"]
 openai = ["openai>=1.50.0"]
 dev = ["pytest>=8.0.0", "pytest-mock>=3.12.0"]
+
+[project.urls]
+Repository = "https://github.com/gtomasella/rag-dg"
+Issues = "https://github.com/gtomasella/rag-dg/issues"
 
 [project.scripts]
 rag-dg = "rag_dg.cli:app"
